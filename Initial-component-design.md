@@ -1,2 +1,1 @@
-
-![Screenshot from 2024-09-16 14-12-42](https://github.com/user-attachments/assets/3815f90d-3af0-4b76-8d83-5c8b1a25708c)
+![Screenshot from 2024-09-16 14-25-47](https://github.com/user-attachments/assets/ec115e70-b17a-4a63-82f4-5e02d5e3acd9)
